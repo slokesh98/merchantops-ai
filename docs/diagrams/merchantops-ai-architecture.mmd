@@ -1,0 +1,23 @@
+flowchart TD
+    A["Synthetic data generator"] --> B["Bundled synthetic CSV: 10,000 records"]
+    B --> D["1. CSV ingestion"]
+    C["User-uploaded synthetic CSV"] --> D
+    D --> E["2. Schema and record validation"]
+    E --> F{"Valid data?"}
+    F -- No --> G["Actionable errors; invalid upload not activated"]
+    F -- Yes --> H["3. Derive latency, error category and SLA result"]
+    H --> I["4. Shared filters: date, country, operation, status"]
+    I --> J["5. Deterministic KPIs and grouped summaries"]
+    I --> K["Detailed records and failure investigation"]
+    J --> L["Plotly interactive charts"]
+    J --> M["Streamlit KPI cards"]
+    L --> N["Streamlit operations dashboard"]
+    M --> N
+    K --> N
+    O["Business configuration: countries, operations, SLA, errors"] -.-> A
+    O -.-> E
+    O -.-> H
+    P["Pytest: data and calculation verification"] -.-> E
+    P -.-> H
+    P -.-> I
+    P -.-> J

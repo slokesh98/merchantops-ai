@@ -1,0 +1,49 @@
+# Phase 1 defaults. SLA values are illustrative, not contractual.
+operations = ["CREATE", "MODIFY"]
+channels = ["API", "PORTAL", "BATCH"]
+statuses = ["SUCCESS", "FAILED"]
+error_categories = ["VALIDATION", "BUSINESS_RULE", "DEPENDENCY", "SYSTEM"]
+failure_stages = ["VALIDATION", "DOWNSTREAM", "PROCESSING"]
+
+[regions]
+NA = ["US", "CA"]
+
+# Processing-time SLA is status-independent; the boundary is inclusive.
+[sla_thresholds_ms.US]
+CREATE = 30000
+MODIFY = 15000
+
+[sla_thresholds_ms.CA]
+CREATE = 30000
+MODIFY = 15000
+
+[errors.VALIDATION_ERROR]
+category = "VALIDATION"
+stage = "VALIDATION"
+
+[errors.DUPLICATE_MERCHANT]
+category = "BUSINESS_RULE"
+stage = "VALIDATION"
+
+[errors.DOWNSTREAM_TIMEOUT]
+category = "DEPENDENCY"
+stage = "DOWNSTREAM"
+
+[errors.SERVICE_UNAVAILABLE]
+category = "DEPENDENCY"
+stage = "DOWNSTREAM"
+
+[errors.INTERNAL_ERROR]
+category = "SYSTEM"
+stage = "PROCESSING"
+
+# Default sample settings. The Milestone 2 generator reads these values.
+[generator]
+records = 10000
+seed = 42
+start_date = 2026-09-01
+end_date = 2026-11-30
+
+[uploads]
+max_bytes = 10485760 # 10 MiB
+max_rows = 100000

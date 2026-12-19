@@ -1,0 +1,24 @@
+# Python and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.tools/
+.uv-cache/
+
+# Secrets, uploads, runtime output
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/uploads/
+*.log
+tmp/
+
+# Operating system / editor scratch files
+.DS_Store
+*.swp
+*.swo
+

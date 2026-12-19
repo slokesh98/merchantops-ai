@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "MerchantOps AI: Run app",
+			"type": "shell",
+			"command": "${userHome}/.local/bin/uv",
+			"args": [
+				"run",
+				"--locked",
+				"streamlit",
+				"run",
+				"app.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
