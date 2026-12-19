@@ -197,3 +197,15 @@ Run the application with `uv run --locked streamlit run app.py` and tests with `
 Suggested commit: `feat: add interactive merchant operations dashboard`.
 
 Milestone 4 is not yet reported as verified. Milestone 5 final verification/handoff is not approved. No new dependency, remote repository, push, deployment or Git commit was introduced.
+
+## GitHub publication — user-authorized public repository (2026-12-19)
+
+The user explicitly requested GitHub publication under `slokesh98`, initially selected private visibility, then requested public visibility and created [slokesh98/merchantops-ai](https://github.com/slokesh98/merchantops-ai). Public visibility was confirmed in GitHub before publication.
+
+Published the initial 38-file project snapshot on `main` through the user's authenticated GitHub browser session, with commit message `feat: publish MerchantOps AI analytics dashboard`. It includes source code, configuration, the 10,000-record synthetic CSV, tests, documentation and original diagrams, `.python-version`, `pyproject.toml` and `uv.lock`. Folder paths and dotfiles were preserved. Virtual environments, caches, credentials, runtime uploads and logs were excluded.
+
+Before committing, the upload manifest matched all 38 intended relative paths. After GitHub processed the commit, its public recursive-tree API listed all 38 files without truncation; every path and byte count matched the local snapshot. The repository page rendered the README and showed Public visibility, the `main` branch and `slokesh98` as the commit author. This publication note is a follow-up documentation update.
+
+GitHub's authenticated web interface supplied the commit identity; no local author identity was invented. GitHub CLI and local Git author settings were not configured. The local folder has not been connected to this remote history; future terminal pushes require normal Git setup and authentication. No application deployment was performed.
+
+Publication does **not** complete Milestone 4 verification or approve Milestone 5. The latest executed automated suite remains the Milestone 3 baseline (179 passed); the changed dashboard's tests are still pending permission to run. The README retains this distinction. No new test-pass claim is made by publishing the repository.
